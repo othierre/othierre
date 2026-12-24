@@ -1,65 +1,28 @@
+<a href="https://thierre.com.br"><img src="./assets/itajuba.png" width="100%" alt="Thierre Fernandes coding beside a white cat above the mountains of Itajubá"></a>
 
-<div align="center">
+<p align="center">
+  <a href="https://thierre.com.br"><strong>Portfolio</strong></a> · 
+  <a href="https://github.com/othierre?tab=repositories">Code</a> · 
+  <a href="https://x.com/thierremarins">@thierremarins</a>
+</p>
 
-# THIERRE FERNANDES
+### Hey, I’m Thierre!
 
-`SOFTWARE DEVELOPER · COMPUTER SCIENCE · BRAZIL`
+I used to sell pixel art. These days I study Computer Science at <a href="https://unifei.edu.br/">UNIFEI</a> in Itajubá, Brazil, and work on student portals and APIs as a software development intern there.
 
-[Website](https://thierre.com.br) · [GitHub](https://github.com/othierre) · [Twitter](https://x.com/thierremarins)
+I still spend a lot of time moving things one pixel to the left.
 
-<br>
+### What I’m building
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:101010&height=100&section=header&text=BUILDING%20WHAT'S%20NEXT.&fontSize=28&fontColor=ffffff&fontAlignY=50" width="100%"/>
+<p><a href="https://github.com/othierre/catmusic"><img align="left" width="44" src="./assets/headphones.svg" alt=""><strong>CatMUSIC</strong></a> · Windows<br>
+An audio console for running live events. <a href="https://catdj.thierre.com.br">Get the app</a></p>
 
-</div>
+<p><a href="https://miauu.unifei.edu.br/vestibular"><img align="left" width="44" src="./assets/cat.svg" alt=""><strong>MIAUU</strong></a> · Education<br>
+Tools for students to find their exam room and get feedback on essays.</p>
 
-## 01 / About
-
-Computer Science undergraduate at the Federal University of Itajubá (UNIFEI), Brazil.
-
-Software developer at DTI/UNIFEI, working at the intersection of software engineering, institutional systems and digital product design.
-
-Interested in building technology that makes complex things simpler.
-
-## 02 / Selected projects
-
-| Project | Description |
-| :--- | :--- |
-| **MIAUU** | Technology for education and academic experiences. |
-| **CatMUSIC** | Desktop audio console for live events. |
-| **CatDJ** | Digital experience for audio software distribution. |
-| **CATS** | Educational technology and social impact. |
-
-## 03 / Engineering
-
-```text
-Languages       C · Python · JavaScript · TypeScript · SQL
-Backend         Django · REST APIs · PostgreSQL
-Frontend        React · Next.js · HTML · CSS
-Infrastructure  Docker · Git · GitLab CI/CD
-Design          Figma · UI/UX · Design Systems
-```
-
-## 04 / Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=othierre&bg_color=0d1117&color=ffffff&line=39d353&point=ffffff&area=true&hide_border=true&hide_title=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=othierre&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=39d353&hide_rank=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=othierre&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e"/>
-
-</div>
+<p><a href="https://cats.org.br"><img align="left" width="44" src="./assets/bolt.svg" alt=""><strong>CATS</strong></a> · UNIFEI<br>
+I lead a free college prep program and build tools for our students and volunteers.</p>
 
 ---
 
-<div align="center">
-
-**Designed with intention. Built with curiosity.**
-
-Itajubá, Minas Gerais · Brazil
-
-[thierre.com.br](https://thierre.com.br)
-
-</div>
+<p align="center"><samp>Python · Django · PostgreSQL · TypeScript · React · Figma</samp></p>
