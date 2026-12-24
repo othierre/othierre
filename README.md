@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://thierre.com.br"><strong>Portfolio</strong></a> ·
   <a href="https://github.com/othierre?tab=repositories">Code</a> ·
-  <a href="https://x.com/thierremarins">@thierremarins</a>
+  <a href="https://x.com/o_thierre">@o_thierre</a>
 </p>
 
 ### Hey, I’m Thierre!
@@ -11,7 +11,7 @@
 I study Computer Science at <a href="https://unifei.edu.br/">UNIFEI</a> in Itajubá, Brazil. I used to sell pixel art, and I still spend a lot of time moving things one pixel to the left.
 
 <p><a href="https://dti.unifei.edu.br/"><img align="left" width="44" height="44" src="./assets/icons/unifei.png" alt=""><strong>DTI · UNIFEI</strong></a> · Software Development Intern<br>
-I build student portals and APIs and work on CI/CD pipelines with GitLab.</p>
+I develop software and digital solutions for the Federal University of Itajubá.</p>
 
 ### What I’m building
 
