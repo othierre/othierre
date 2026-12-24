@@ -1,4 +1,4 @@
-<a href="https://thierre.com.br"><img src="./assets/itajuba.png" width="100%" alt="Original pixel art by Thierre Fernandes, featuring his character holding a flower beneath a blue sky"></a>
+<a href="https://thierre.com.br"><img src="./assets/banner.webp" width="100%" alt="Thierre Fernandes — original pixel art"></a>
 
 <p align="center">
   <a href="https://thierre.com.br"><strong>Portfolio</strong></a> ·
