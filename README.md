@@ -1,4 +1,4 @@
-<a href="https://thierre.com.br"><img src="./assets/itajuba.png" width="100%" alt="Thierre Fernandes coding beside a white cat above the mountains of Itajubá"></a>
+<a href="https://thierre.com.br"><img src="./assets/itajuba.png" width="100%" alt="Original pixel art by Thierre Fernandes, featuring his character holding a flower beneath a blue sky"></a>
 
 <p align="center">
   <a href="https://thierre.com.br"><strong>Portfolio</strong></a> ·
