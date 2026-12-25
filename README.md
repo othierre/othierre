@@ -11,7 +11,7 @@
 I study Computer Science at <a href="https://unifei.edu.br/">UNIFEI</a> in Itajubá, Brazil. I used to sell pixel art, and I still spend a lot of time moving things one pixel to the left.
 
 <p><a href="https://dti.unifei.edu.br/"><img align="left" width="44" height="44" src="./assets/icons/unifei.png" alt=""><strong>DTI · UNIFEI</strong></a> · Software Development Intern<br>
-I develop software and digital solutions for the Federal University of Itajubá.</p>
+I work on full-stack development with Python, Django, PHP and Next.js. I rebuilt the enrollment system's frontend and develop internal APIs.</p>
 
 ### What I’m building
 
@@ -19,7 +19,7 @@ I develop software and digital solutions for the Federal University of Itajubá.
 An audio console for running live events. <a href="https://catdj.thierre.com.br">Get the app</a></p>
 
 <p><a href="https://miauu.unifei.edu.br/vestibular"><img align="left" width="44" src="./assets/cat.svg" alt=""><strong>MIAUU</strong></a> · Education<br>
-Tools for students to find their exam room and get feedback on essays.</p>
+I led technology and developed MIAUU, a CATS academic and administrative management platform with automations and integrations.</p>
 
 <p><a href="https://cats.org.br"><img align="left" width="44" src="./assets/bolt.svg" alt=""><strong>CATS</strong></a> · UNIFEI<br>
 I lead a free college prep program and build tools for our students and volunteers.</p>
@@ -31,13 +31,13 @@ I lead a free college prep program and build tools for our students and voluntee
   <img src="./assets/icons/c.png" width="24" height="24" align="absmiddle" alt="">&nbsp;C &ensp;
   <img src="./assets/icons/python.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Python &ensp;
   <img src="./assets/icons/javascript.png" width="24" height="24" align="absmiddle" alt="">&nbsp;JavaScript &ensp;
-  <img src="./assets/icons/typescript.png" width="24" height="24" align="absmiddle" alt="">&nbsp;TypeScript
+  <img src="./assets/icons/typescript.png" width="24" height="24" align="absmiddle" alt="">&nbsp;TypeScript &nbsp; PHP
 </p>
 
 <p><strong>Frameworks &amp; libraries</strong></p>
 <p>
   <img src="./assets/icons/django.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Django &ensp;
-  <img src="./assets/icons/react.png" width="24" height="24" align="absmiddle" alt="">&nbsp;React
+  <img src="./assets/icons/react.png" width="24" height="24" align="absmiddle" alt="">&nbsp;React &nbsp; Next.js
 </p>
 
 <p><strong>Database &amp; tools</strong></p>
