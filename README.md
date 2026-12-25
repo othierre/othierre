@@ -31,13 +31,13 @@ I lead a free college prep program and build tools for our students and voluntee
   <img src="./assets/icons/c.png" width="24" height="24" align="absmiddle" alt="">&nbsp;C &ensp;
   <img src="./assets/icons/python.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Python &ensp;
   <img src="./assets/icons/javascript.png" width="24" height="24" align="absmiddle" alt="">&nbsp;JavaScript &ensp;
-  <img src="./assets/icons/typescript.png" width="24" height="24" align="absmiddle" alt="">&nbsp;TypeScript &nbsp; PHP
+  <img src="./assets/icons/typescript.png" width="24" height="24" align="absmiddle" alt="">&nbsp;TypeScript &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/php/php-original.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;PHP
 </p>
 
 <p><strong>Frameworks &amp; libraries</strong></p>
 <p>
   <img src="./assets/icons/django.png" width="24" height="24" align="absmiddle" alt="">&nbsp;Django &ensp;
-  <img src="./assets/icons/react.png" width="24" height="24" align="absmiddle" alt="">&nbsp;React &nbsp; Next.js
+  <img src="./assets/icons/react.png" width="24" height="24" align="absmiddle" alt="">&nbsp;React &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/nextjs/nextjs-original.svg" width="24" height="24" align="absmiddle" alt="">&nbsp;Next.js
 </p>
 
 <p><strong>Database &amp; tools</strong></p>
