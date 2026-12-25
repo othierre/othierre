@@ -16,7 +16,7 @@ I work on full-stack development with Python, Django, PHP and Next.js. I rebuilt
 ### What I’m building
 
 <p><a href="https://github.com/othierre/catmusic"><img align="left" width="44" src="./assets/headphones.svg" alt=""><strong>CatMUSIC</strong></a> · Windows<br>
-An audio console for running live events. <a href="https://catdj.thierre.com.br">Get the app</a></p>
+An audio console for running live events. <a href="https://github.com/othierre/catmusic/releases/latest">Get the app</a></p>
 
 <p><a href="https://miauu.unifei.edu.br/vestibular"><img align="left" width="44" src="./assets/cat.svg" alt=""><strong>MIAUU</strong></a> · Education<br>
 I led technology and developed MIAUU, a CATS academic and administrative management platform with automations and integrations.</p>
